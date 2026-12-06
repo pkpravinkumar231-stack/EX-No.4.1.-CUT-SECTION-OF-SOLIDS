@@ -1,48 +1,110 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+
+# Ex.No.-4.1 - Cut Section of Solids
 
 ## AIM
-To create the solid model from given drawing and section the solid model
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
+To sketch the given drawing with dimensions using Fusion 360 tool.
+
+## REQUIREMENTS
+
+1. Autodesk Fusion 360
 2. Windows 10
-3.16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (Integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+## PROCEDURE
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+### Step 1: Creating a New Sketch
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Begin by opening a new sketch and choosing the Top View as the sketch plane.
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+![image alt]()
 
-5.	Use inspect feature to measure the dimensions of sketch.
+### Step 2: Drawing the Basic Geometry
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+1. Draw three circles from the origin with diameters of 20 mm, 30 mm and 50 mm, respectively.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+2. Create two opposite lines from the origin, maintaining a length of 35 mm on each side.
 
-7.Use extrude option to convert 3D model from sketch
+### Step 3: Creating the Outer Circles
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+1. At the ends of these lines, sketch two sets of circles, each consisting of an inner circle of 12 mm diameter and an outer circle of 30 mm radius.
 
-8.Use revolve option to convert 2D to 3D.
+2. Join the outer circles to the centre circle using the Tangent method and repeat the same tangent operation on both sides.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+![image alt]()
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+### Step 4: Trimming the Profile
 
-## OUTPUT:
+1. Make the required tangent connections between the 15 mm radius circles and the centre circle at all four sides.
+2. Remove the extra portions using the Trim command.
 
-## RESULT:
+![image alt]()
 
-Thus, the cut section for solid model is created.
+### Step 5: Creating the Main Solid
 
+1. Extrude the finished sketch profile to a height of 10 mm.
+
+![image alt]()
+
+### Step 6: Creating the Circular Features
+
+1. At the origin, sketch a 50 mm diameter circle and extrude it by 28 mm.
+2. Then create a 30 mm diameter circle and extrude it by 6 mm.
+
+![image alt]()
+
+3. Draw a 20 mm diameter circle at the same centre and extrude it backwards by 20 mm (-20 mm) to create the hole feature.
+
+![image alt]()
+
+### Step 7: Setting Up the Offset Plane
+
+1. Select Construct → Offset Plane.
+2. Choose the Right View plane and set the offset distance to -25 mm.
+
+![image alt]()
+
+### Step 8: Creating the Side Feature
+
+1. Create a sketch on the newly formed plane.
+2. In the Left View orientation, draw a centre line measuring 12 mm.
+3. Draw a 6 mm diameter circle at the line's endpoint and extrude it to the required distance.
+
+![image alt]()
+
+4. Complete the operation by selecting Finish Sketch.
+
+![image alt]()
+
+### Step 9: Creating the Engineering Drawing
+
+1. Enter the Drawing workspace and set the drawing standard to ISO.
+
+![image alt]()
+
+2. Open a new drawing file, select Manual placement, and specify the scale as 1:0.5.
+
+### Step 10: Creating the Sectional View
+
+1. Use the Section View command on the Top View to generate the sectional Front View.
+
+2. Complete the drawing by applying all necessary linear, radius and diameter measurements.
+
+![image alt]()
+
+## OUTPUT
+
+### 3D Model
+
+![image alt]()
+
+### 2D Engineering Drawing
+
+![image alt]()
+
+## RESULT
+
+Thus the given sketch is drawn and drafted using Fusion 360 tool.
